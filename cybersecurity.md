@@ -5,7 +5,7 @@ From your first security job to leading a security program.
 ```mermaid
 flowchart LR
   subgraph L0["Entry"]
-    cyb00["Security+"]
+    cyb00["Security+ (SY0-801)"]
   end
   subgraph L1["Practitioner"]
     cyb10["CySA+"]
@@ -23,7 +23,7 @@ flowchart LR
 
 | Certification | Issuer | Level | Good for | Free readiness check |
 | --- | --- | --- | --- | --- |
-| CompTIA Security+ | CompTIA | Entry | First security role, broad fundamentals | [Check readiness](https://edureify.com/certification/cybersecurity/comptia-security-plus/readiness-test?utm_source=github&utm_medium=repo&utm_campaign=gh_roadmaps_cybersecurity) |
+| CompTIA Security+ (V8, SY0-801, from Nov 17, 2026; SY0-701 retires June 11, 2027 in English) | CompTIA | Entry | First security role, broad fundamentals | [Check readiness](https://edureify.com/certification/cybersecurity/comptia-security-plus/readiness-test?utm_source=github&utm_medium=repo&utm_campaign=gh_roadmaps_cybersecurity) |
 | CompTIA CySA+ | CompTIA | Practitioner | SOC and threat detection work | [Check readiness](https://edureify.com/certification/cybersecurity/comptia-cysa-plus/readiness-test?utm_source=github&utm_medium=repo&utm_campaign=gh_roadmaps_cybersecurity) |
 | CEH | EC-Council | Practitioner | Offensive security basics, ethical hacking | [Check readiness](https://edureify.com/certification/cybersecurity/ceh/readiness-test?utm_source=github&utm_medium=repo&utm_campaign=gh_roadmaps_cybersecurity) |
 | SSCP | ISC2 | Practitioner | Hands-on security operations and administration | [Check readiness](https://edureify.com/certification/cybersecurity/sscp/readiness-test?utm_source=github&utm_medium=repo&utm_campaign=gh_roadmaps_cybersecurity) |
@@ -34,6 +34,7 @@ flowchart LR
 ## How to choose
 
 - Starting out: Security+ gives you the vocabulary most job posts expect.
+- Security+ has a new version: V8 (SY0-801) launched November 17, 2026 and adds AI-related security risks such as prompt injection and model poisoning. V7 (SY0-701) stays available until June 11, 2027 in English (August 13, 2027 in Japanese, Portuguese, Spanish and Thai). Both are up to 90 questions in 90 minutes, but the domain weights changed, so check which version your study materials cover before you book.
 - Hands-on or management? CySA+/CEH lean technical; CISM leans program management; CISSP covers both but is management-heavy.
 - Leader-level certs require years of paid experience to be fully certified. Check the issuer's current rules before you book.
 
@@ -42,6 +43,8 @@ flowchart LR
 Always confirm exam details, fees and eligibility with the issuer:
 
 - [CompTIA](https://www.comptia.org/certifications)
+- [CompTIA Security+ V8 (SY0-801)](https://www.comptia.org/en-us/certifications/security/v8/)
+- [CompTIA Security+ V7 (SY0-701, retiring)](https://www.comptia.org/en-us/certifications/security/v7/)
 - [ISC2](https://www.isc2.org/certifications)
 - [ISACA](https://www.isaca.org/credentialing)
 - [EC-Council](https://www.eccouncil.org)
